@@ -1,4 +1,4 @@
-# 2D Platformer
+# IntroToGamesProgrammingFinalPoject
 Controls:
 Movement: A,D
 Jumping (once unlocked): Space
